@@ -7,6 +7,7 @@ energi_spelare = 100
 
 
 
+
 attack_zombie = ['Biter', 'Slå', 'Attack med laserpinne', 'Attack med 850 som kostar 45000']
 skador_zombie = [7, 10, 15, 20]
 
